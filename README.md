@@ -2,6 +2,10 @@
 
 An AI-assisted civic issue reporting and spatial analytics web application built with **Next.js 15**, **React 19**, **Tailwind CSS**, and **Leaflet**, with an optional **Express + PostgreSQL (PostGIS) + Cloudinary** backend.
 
+**Live Demo (Railway):**
+- **Citizen Portal:** [https://smartcityissuereporter-main-production.up.railway.app](https://smartcityissuereporter-main-production.up.railway.app)
+- **Admin Heatmap Dashboard:** [https://smartcityissuereporter-main-production.up.railway.app/admin](https://smartcityissuereporter-main-production.up.railway.app/admin)
+
 Citizens can report infrastructure problems (potholes, garbage/waste, and other civic issues) with photo uploads, automatic AI categorization, and interactive map location picking. Administrators can monitor problem hotspots through a severity-weighted heatmap dashboard with filtering and status management.
 
 ---
